@@ -1,0 +1,6 @@
+{
+    "root": "/home/santos/workspace/python/bot_pdf",
+    "venv": ".venv",
+    "venvPath": "./",
+    "python": "./.venv/bin/python"
+}
